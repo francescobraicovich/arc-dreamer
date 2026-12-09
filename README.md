@@ -1,8 +1,8 @@
 # arc-dreamer
 
-Chapter 03 of [**Solving ARC with Deep Reinforcement Learning**](https://francescobraicovich.github.io/arc-agi-with-rl/): a simplified Dreamer-style actor-critic trained inside the frozen compositional world model of [`arc-world-model`](https://github.com/francescobraicovich/arc-world-model), benchmarked against the same agent trained directly in the interpreter.
+Chapter 03 of [**Why We Didn’t Solve ARC with Deep Reinforcement Learning**](https://francescobraicovich.github.io/arc-agi-with-rl/): a simplified Dreamer-style actor-critic trained inside the frozen compositional world model of [`arc-world-model`](https://github.com/francescobraicovich/arc-world-model), benchmarked against the same agent trained directly in the interpreter.
 
-**Author:** Francesco Braicovich · Hephaestus Applied AI
+**Author:** Francesco Braicovich
 
 ## Series repositories
 
