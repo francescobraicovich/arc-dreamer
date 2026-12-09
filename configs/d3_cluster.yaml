@@ -1,0 +1,36 @@
+# D3: D2b's chained_sup run with its dreams in the frozen world model (docs/project/plan.md, section 3.3). The only
+# change to training is `world: model`; `eval_start`, `audit_every` and `audit_eval` add measurements and leave the
+# training unchanged (tests/test_d3.py). Submit (one job, at most 5 GPU-hours):
+#   sbatch --job-name=a3d-d3 --time=05:00:00 --export=ALL,CONFIG=configs/d3_cluster.yaml,RUNS=runs/d3 \
+#     slurm/d2.sh chained true chained_sup
+# It ran as job 813928 with --partition=medium_gpuh200 added (docs/project/decisions.md, choices for D3).
+model_run: ../I-have-a-dreamer/runs/v2/supervised_compositional_seed0
+data: ../I-have-a-dreamer/data/v2_full.pt
+eval_set: results/d2_eval_set.pt
+world: model
+device: cuda
+workers: 12
+act_workers: 2
+batch: 1024
+horizon: 15
+act_envs: 256
+loss_chunk: 128
+updates: 1800         # as D2b (plan.md 3.2, 3.3)
+evaluations: 10
+warmup: 200
+supervised_updates: 2000
+supervised_batch: 1024
+actor_dim: 256
+actor_depth: 3
+critic_dim: 256
+critic_depth: 2
+heads: 8
+mlp_dim: 512
+embed: 32
+eval_batch: 1024
+eval_chunk: 16
+max_hours: 4.8
+time_aware: true
+eval_start: true
+audit_every: 20
+audit_eval: true

@@ -1,0 +1,30 @@
+# D2, the control arm, on the cluster (docs/project/plan.md, section 3.1). Paths are relative to arc3-dreamer, which
+# sits next to the cluster's copies of I-have-a-dreamer and arc3 in arc_study_v2/.
+# `updates` is set from the speed table of the check job (results/speed_*.json) so that the three actors together fit
+# in 6 GPU-hours; it is the same for all three, and the final checkpoint is the one reported.
+model_run: ../I-have-a-dreamer/runs/v2/supervised_compositional_seed0
+data: ../I-have-a-dreamer/data/v2_full.pt
+eval_set: results/d2_eval_set.pt
+world: interpreter
+device: cuda
+workers: 12
+act_workers: 2
+batch: 1024
+horizon: 15
+act_envs: 256
+loss_chunk: 128
+updates: 1800         # from the check job 812513 (results/speed_gnode05.json, runs/d2_pilot): see docs/project/plan.md 3.1
+evaluations: 10
+warmup: 200
+supervised_updates: 2000
+supervised_batch: 1024
+actor_dim: 256
+actor_depth: 3
+critic_dim: 256
+critic_depth: 2
+heads: 8
+mlp_dim: 512
+embed: 32
+eval_batch: 1024
+eval_chunk: 16
+max_hours: 2.8

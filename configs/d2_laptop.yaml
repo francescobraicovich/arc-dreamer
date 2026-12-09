@@ -1,0 +1,29 @@
+# D2 smoke run on the laptop: a test of the code, not a result (docs/project/plan.md, section 3.1).
+# Paths are relative to the arc3-dreamer folder.
+model_run: ../I-have-a-dreamer/runs/small/v2_supervised_compositional
+data: ../I-have-a-dreamer/data/v2_slice.pt
+eval_set: runs/laptop/d2_eval_set.pt
+out: runs/laptop/d2_chained
+device: cpu          # MPS (torch 2.4) gives NaN actor gradients and lacks 5-D reductions; the cluster uses CUDA
+workers: 3
+act_workers: 1
+batch: 64
+act_envs: 64
+loss_chunk: 16         # 16 dreams x 16 states per backward: about 1.5 GB of activations
+updates: 300
+evaluations: 3
+warmup: 50
+supervised_updates: 200
+supervised_batch: 256
+actor_dim: 128
+actor_depth: 2
+critic_dim: 128
+critic_depth: 2
+heads: 4
+mlp_dim: 256
+embed: 16
+repval_episodes: 32
+eval_batch: 128
+eval_chunk: 8
+threads: 4
+log_every: 10

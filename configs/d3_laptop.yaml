@@ -1,0 +1,35 @@
+# D3 pipeline test on the laptop cell: a test of the code, not a result (docs/project/plan.md, section 3.3).
+model_run: ../I-have-a-dreamer/runs/small/v2_supervised_compositional
+data: ../I-have-a-dreamer/data/v2_slice.pt
+eval_set: runs/laptop/d2_eval_set.pt
+out: runs/laptop/d3_chained_sup
+world: model
+actor: chained
+supervised_start: true
+time_aware: true
+eval_start: true
+audit_every: 2
+audit_eval: true
+device: cpu          # MPS (torch 2.4) gives NaN actor gradients; the cluster uses CUDA
+workers: 2
+act_workers: 1
+batch: 32
+act_envs: 32
+loss_chunk: 16
+updates: 6
+evaluations: 1
+warmup: 2
+supervised_updates: 20
+supervised_batch: 128
+actor_dim: 128
+actor_depth: 2
+critic_dim: 128
+critic_depth: 2
+heads: 4
+mlp_dim: 256
+embed: 16
+repval_episodes: 16
+eval_batch: 128
+eval_chunk: 8
+threads: 4
+log_every: 1

@@ -1,0 +1,696 @@
+{
+ "eval_set_md5": "011181ceb4bd166fa37583677cbeacdd",
+ "pairs": 5806,
+ "updates": {
+  "chained": 1800,
+  "chained_sup": 1800,
+  "flat": 1800
+ },
+ "table": {
+  "all/1": {
+   "n": 1132,
+   "random": 0.03820671378091873,
+   "chained": 0.0,
+   "chained_sup": 0.8639575971731449,
+   "flat": 0.0
+  },
+  "random/1": {
+   "n": 500,
+   "random": 0.02875,
+   "chained": 0.0,
+   "chained_sup": 0.852,
+   "flat": 0.0
+  },
+  "rearc/1": {
+   "n": 500,
+   "random": 0.0495,
+   "chained": 0.0,
+   "chained_sup": 0.88,
+   "flat": 0.0
+  },
+  "arc_train/1": {
+   "n": 132,
+   "random": 0.03125,
+   "chained": 0.0,
+   "chained_sup": 0.8484848484848485,
+   "flat": 0.0
+  },
+  "all/2": {
+   "n": 1133,
+   "random": 0.0031994704324801414,
+   "chained": 0.0,
+   "chained_sup": 0.6584289496910856,
+   "flat": 0.0
+  },
+  "random/2": {
+   "n": 500,
+   "random": 0.00125,
+   "chained": 0.0,
+   "chained_sup": 0.584,
+   "flat": 0.0
+  },
+  "rearc/2": {
+   "n": 500,
+   "random": 0.005,
+   "chained": 0.0,
+   "chained_sup": 0.724,
+   "flat": 0.0
+  },
+  "arc_train/2": {
+   "n": 133,
+   "random": 0.0037593984962406013,
+   "chained": 0.0,
+   "chained_sup": 0.6917293233082706,
+   "flat": 0.0
+  },
+  "all/3": {
+   "n": 1144,
+   "random": 0.0021853146853146855,
+   "chained": 0.0,
+   "chained_sup": 0.5777972027972028,
+   "flat": 0.0
+  },
+  "random/3": {
+   "n": 500,
+   "random": 0.001,
+   "chained": 0.0,
+   "chained_sup": 0.456,
+   "flat": 0.0
+  },
+  "rearc/3": {
+   "n": 500,
+   "random": 0.00275,
+   "chained": 0.0,
+   "chained_sup": 0.652,
+   "flat": 0.0
+  },
+  "arc_train/3": {
+   "n": 144,
+   "random": 0.004340277777777778,
+   "chained": 0.0,
+   "chained_sup": 0.7430555555555556,
+   "flat": 0.0
+  },
+  "all/4": {
+   "n": 1101,
+   "random": 0.0009082652134423251,
+   "chained": 0.0,
+   "chained_sup": 0.44595821980018163,
+   "flat": 0.0
+  },
+  "random/4": {
+   "n": 500,
+   "random": 0.0,
+   "chained": 0.0,
+   "chained_sup": 0.336,
+   "flat": 0.0
+  },
+  "rearc/4": {
+   "n": 500,
+   "random": 0.00125,
+   "chained": 0.0,
+   "chained_sup": 0.53,
+   "flat": 0.0
+  },
+  "arc_train/4": {
+   "n": 101,
+   "random": 0.0037128712871287127,
+   "chained": 0.0,
+   "chained_sup": 0.5742574257425742,
+   "flat": 0.0
+  },
+  "all/5+": {
+   "n": 1296,
+   "random": 0.0005787037037037037,
+   "chained": 0.0,
+   "chained_sup": 0.2492283950617284,
+   "flat": 0.0
+  },
+  "random/5+": {
+   "n": 500,
+   "random": 0.0,
+   "chained": 0.0,
+   "chained_sup": 0.172,
+   "flat": 0.0
+  },
+  "rearc/5+": {
+   "n": 500,
+   "random": 0.00075,
+   "chained": 0.0,
+   "chained_sup": 0.342,
+   "flat": 0.0
+  },
+  "arc_train/5+": {
+   "n": 296,
+   "random": 0.001266891891891892,
+   "chained": 0.0,
+   "chained_sup": 0.22297297297297297,
+   "flat": 0.0
+  }
+ },
+ "diagnostic_noop_share": {
+  "all/1": {
+   "chained": 0.0,
+   "chained_sup": 0.006956713780918728,
+   "flat": 0.0
+  },
+  "all/2": {
+   "chained": 0.0,
+   "chained_sup": 0.025485436893203883,
+   "flat": 0.0
+  },
+  "all/3": {
+   "chained": 0.0,
+   "chained_sup": 0.020924388111888112,
+   "flat": 0.0
+  },
+  "all/4": {
+   "chained": 0.0,
+   "chained_sup": 0.024409627611262488,
+   "flat": 0.0
+  },
+  "all/5+": {
+   "chained": 0.0,
+   "chained_sup": 0.02724729938271605,
+   "flat": 0.0
+  }
+ },
+ "diagnostic_quick_curves": {
+  "chained": {
+   "180": {
+    "all/1": 0.04666666666666667,
+    "all/2": 0.0
+   },
+   "360": {
+    "all/1": 0.06,
+    "all/2": 0.0
+   },
+   "540": {
+    "all/1": 0.07333333333333333,
+    "all/2": 0.0
+   },
+   "720": {
+    "all/1": 0.07333333333333333,
+    "all/2": 0.0
+   },
+   "900": {
+    "all/1": 0.04666666666666667,
+    "all/2": 0.0
+   },
+   "1080": {
+    "all/1": 0.04666666666666667,
+    "all/2": 0.013333333333333334
+   },
+   "1260": {
+    "all/1": 0.02,
+    "all/2": 0.0
+   },
+   "1440": {
+    "all/1": 0.0,
+    "all/2": 0.0
+   },
+   "1620": {
+    "all/1": 0.0,
+    "all/2": 0.0
+   },
+   "1800": {
+    "all/1": 0.0,
+    "all/2": 0.0
+   }
+  },
+  "chained_sup": {
+   "180": {
+    "all/1": 0.8666666666666667,
+    "all/2": 0.6266666666666667
+   },
+   "360": {
+    "all/1": 0.8933333333333333,
+    "all/2": 0.6666666666666666
+   },
+   "540": {
+    "all/1": 0.8533333333333334,
+    "all/2": 0.6733333333333333
+   },
+   "720": {
+    "all/1": 0.8533333333333334,
+    "all/2": 0.64
+   },
+   "900": {
+    "all/1": 0.8266666666666667,
+    "all/2": 0.6533333333333333
+   },
+   "1080": {
+    "all/1": 0.8466666666666667,
+    "all/2": 0.6933333333333334
+   },
+   "1260": {
+    "all/1": 0.8733333333333333,
+    "all/2": 0.66
+   },
+   "1440": {
+    "all/1": 0.8666666666666667,
+    "all/2": 0.6666666666666666
+   },
+   "1620": {
+    "all/1": 0.8733333333333333,
+    "all/2": 0.7
+   },
+   "1800": {
+    "all/1": 0.8639575971731449,
+    "all/2": 0.6584289496910856
+   }
+  },
+  "flat": {
+   "180": {
+    "all/1": 0.0,
+    "all/2": 0.0
+   },
+   "360": {
+    "all/1": 0.0,
+    "all/2": 0.0
+   },
+   "540": {
+    "all/1": 0.0,
+    "all/2": 0.0
+   },
+   "720": {
+    "all/1": 0.0,
+    "all/2": 0.0
+   },
+   "900": {
+    "all/1": 0.0,
+    "all/2": 0.0
+   },
+   "1080": {
+    "all/1": 0.0,
+    "all/2": 0.0
+   },
+   "1260": {
+    "all/1": 0.0,
+    "all/2": 0.0
+   },
+   "1440": {
+    "all/1": 0.0,
+    "all/2": 0.0
+   },
+   "1620": {
+    "all/1": 0.0,
+    "all/2": 0.0
+   },
+   "1800": {
+    "all/1": 0.0,
+    "all/2": 0.0
+   }
+  }
+ },
+ "diagnostic_after_results_drift": {
+  "chained": [
+   {
+    "update": 100,
+    "dream_reward": -11.230327606201172,
+    "dream_return": -85.16981506347656,
+    "dream_ended": 0.62109375,
+    "value_min": -4.549455642700195,
+    "entropy": 7.58605455358533,
+    "grad_actor": 0.3979076147079468,
+    "act_one_colour": 0.692
+   },
+   {
+    "update": 200,
+    "dream_reward": -4.143119812011719,
+    "dream_return": -80.4145736694336,
+    "dream_ended": 0.177734375,
+    "value_min": -47.54588317871094,
+    "entropy": 7.01337592992215,
+    "grad_actor": 0.16595788300037384,
+    "act_one_colour": 0.13953488372093023
+   },
+   {
+    "update": 400,
+    "dream_reward": -2.0021286010742188,
+    "dream_return": -83.4950180053711,
+    "dream_ended": 0.134765625,
+    "value_min": -74.09827423095703,
+    "entropy": 5.822740683288471,
+    "grad_actor": 0.05468820407986641,
+    "act_one_colour": 0.10734463276836158
+   },
+   {
+    "update": 600,
+    "dream_reward": -1.7058558464050293,
+    "dream_return": -98.330810546875,
+    "dream_ended": 0.103515625,
+    "value_min": -103.13911437988281,
+    "entropy": 5.682461700745718,
+    "grad_actor": 0.05364054813981056,
+    "act_one_colour": 0.09248554913294797
+   },
+   {
+    "update": 800,
+    "dream_reward": -1.9361932277679443,
+    "dream_return": -111.01173400878906,
+    "dream_ended": 0.12109375,
+    "value_min": -162.36734008789062,
+    "entropy": 5.624340769694078,
+    "grad_actor": 0.04002406820654869,
+    "act_one_colour": 0.09659090909090909
+   },
+   {
+    "update": 1000,
+    "dream_reward": -1.695793628692627,
+    "dream_return": -125.4954833984375,
+    "dream_ended": 0.1220703125,
+    "value_min": -192.2716522216797,
+    "entropy": 5.566033552317145,
+    "grad_actor": 0.03811381757259369,
+    "act_one_colour": 0.07428571428571429
+   },
+   {
+    "update": 1200,
+    "dream_reward": -1.5471287965774536,
+    "dream_return": -142.07095336914062,
+    "dream_ended": 0.0908203125,
+    "value_min": -205.42144775390625,
+    "entropy": 5.585859484106947,
+    "grad_actor": 0.02214876376092434,
+    "act_one_colour": 0.06976744186046512
+   },
+   {
+    "update": 1400,
+    "dream_reward": -68.94569396972656,
+    "dream_return": -123.45730590820312,
+    "dream_ended": 1.0,
+    "value_min": -205.29605102539062,
+    "entropy": 6.751976982654497,
+    "grad_actor": 0.05057042837142944,
+    "act_one_colour": 1.0
+   },
+   {
+    "update": 1600,
+    "dream_reward": -106.84367370605469,
+    "dream_return": -120.55901336669922,
+    "dream_ended": 1.0,
+    "value_min": -186.87155151367188,
+    "entropy": 6.029240135811026,
+    "grad_actor": 0.015161578543484211,
+    "act_one_colour": 1.0
+   },
+   {
+    "update": 1800,
+    "dream_reward": -99.0975112915039,
+    "dream_return": -112.71897888183594,
+    "dream_ended": 1.0,
+    "value_min": -157.32742309570312,
+    "entropy": 3.8871798962619546,
+    "grad_actor": 0.006176540162414312,
+    "act_one_colour": 0.9991166077738516
+   }
+  ],
+  "chained_sup": [
+   {
+    "update": 100,
+    "dream_reward": 2.487046480178833,
+    "dream_return": 29.73160743713379,
+    "dream_ended": 0.3515625,
+    "value_min": 0.6128717660903931,
+    "entropy": 3.96526896309478,
+    "grad_actor": 0.19597655534744263,
+    "act_one_colour": 0.03271028037383177
+   },
+   {
+    "update": 200,
+    "dream_reward": 2.4338254928588867,
+    "dream_return": 29.537578582763672,
+    "dream_ended": 0.2958984375,
+    "value_min": -0.15350592136383057,
+    "entropy": 3.2554971888518125,
+    "grad_actor": 0.13498453795909882,
+    "act_one_colour": 0.032407407407407406
+   },
+   {
+    "update": 400,
+    "dream_reward": 2.79168438911438,
+    "dream_return": 31.785194396972656,
+    "dream_ended": 0.30859375,
+    "value_min": -0.3154611587524414,
+    "entropy": 2.4062918980460783,
+    "grad_actor": 0.13685840368270874,
+    "act_one_colour": 0.017857142857142856
+   },
+   {
+    "update": 600,
+    "dream_reward": 2.354576349258423,
+    "dream_return": 24.629833221435547,
+    "dream_ended": 0.28515625,
+    "value_min": -7.348869323730469,
+    "entropy": 2.034829524530152,
+    "grad_actor": 0.12596933543682098,
+    "act_one_colour": 0.015544041450777202
+   },
+   {
+    "update": 800,
+    "dream_reward": 2.6863954067230225,
+    "dream_return": 25.79074478149414,
+    "dream_ended": 0.328125,
+    "value_min": -21.83536148071289,
+    "entropy": 2.1437656825491036,
+    "grad_actor": 0.11243370920419693,
+    "act_one_colour": 0.010050251256281407
+   },
+   {
+    "update": 1000,
+    "dream_reward": 2.314470052719116,
+    "dream_return": 16.003761291503906,
+    "dream_ended": 0.3193359375,
+    "value_min": -30.775014877319336,
+    "entropy": 1.9787538055323777,
+    "grad_actor": 0.1288209706544876,
+    "act_one_colour": 0.03347280334728033
+   },
+   {
+    "update": 1200,
+    "dream_reward": 2.012944459915161,
+    "dream_return": 22.470788955688477,
+    "dream_ended": 0.3203125,
+    "value_min": -31.535409927368164,
+    "entropy": 2.215332303918329,
+    "grad_actor": 0.11254407465457916,
+    "act_one_colour": 0.005319148936170213
+   },
+   {
+    "update": 1400,
+    "dream_reward": 2.6213860511779785,
+    "dream_return": 23.979093551635742,
+    "dream_ended": 0.34765625,
+    "value_min": -33.687252044677734,
+    "entropy": 2.279384944588973,
+    "grad_actor": 0.08618830144405365,
+    "act_one_colour": 0.01818181818181818
+   },
+   {
+    "update": 1600,
+    "dream_reward": 2.3536200523376465,
+    "dream_return": 21.11623764038086,
+    "dream_ended": 0.341796875,
+    "value_min": -38.09495544433594,
+    "entropy": 2.6166969329545795,
+    "grad_actor": 0.08578299731016159,
+    "act_one_colour": 0.016597510373443983
+   },
+   {
+    "update": 1800,
+    "dream_reward": 2.6111950874328613,
+    "dream_return": 24.458492279052734,
+    "dream_ended": 0.341796875,
+    "value_min": -42.41204833984375,
+    "entropy": 2.63353793899089,
+    "grad_actor": 0.07301975786685944,
+    "act_one_colour": 0.025210084033613446
+   }
+  ],
+  "flat": [
+   {
+    "update": 100,
+    "dream_reward": -18.893075942993164,
+    "dream_return": -103.625732421875,
+    "dream_ended": 0.8720703125,
+    "value_min": -4.991846084594727,
+    "entropy": 7.634275462036169,
+    "grad_actor": 0.09247103333473206,
+    "act_one_colour": 0.8950276243093923
+   },
+   {
+    "update": 200,
+    "dream_reward": -15.34296989440918,
+    "dream_return": -118.57459259033203,
+    "dream_ended": 0.791015625,
+    "value_min": -66.66665649414062,
+    "entropy": 7.622823087218163,
+    "grad_actor": 0.04911540448665619,
+    "act_one_colour": 0.8208469055374593
+   },
+   {
+    "update": 400,
+    "dream_reward": -31.572242736816406,
+    "dream_return": -126.25660705566406,
+    "dream_ended": 0.986328125,
+    "value_min": -120.00904083251953,
+    "entropy": 7.5780030421165465,
+    "grad_actor": 0.023942764848470688,
+    "act_one_colour": 0.9883527454242929
+   },
+   {
+    "update": 600,
+    "dream_reward": -55.333858489990234,
+    "dream_return": -121.22752380371094,
+    "dream_ended": 1.0,
+    "value_min": -137.52975463867188,
+    "entropy": 7.2759962793078765,
+    "grad_actor": 0.015928367152810097,
+    "act_one_colour": 0.9982638888888888
+   },
+   {
+    "update": 800,
+    "dream_reward": -107.56879425048828,
+    "dream_return": -110.39628601074219,
+    "dream_ended": 1.0,
+    "value_min": -135.36395263671875,
+    "entropy": 0.5676747690584292,
+    "grad_actor": 0.0032449266873300076,
+    "act_one_colour": 1.0
+   },
+   {
+    "update": 1000,
+    "dream_reward": -110.44879913330078,
+    "dream_return": -111.41552734375,
+    "dream_ended": 1.0,
+    "value_min": -139.14828491210938,
+    "entropy": 0.2563390579554807,
+    "grad_actor": 0.0010961437365040183,
+    "act_one_colour": 1.0
+   },
+   {
+    "update": 1200,
+    "dream_reward": -110.45000457763672,
+    "dream_return": -111.52530670166016,
+    "dream_ended": 1.0,
+    "value_min": -144.00607299804688,
+    "entropy": 0.2030054367581859,
+    "grad_actor": 0.0009549390524625778,
+    "act_one_colour": 1.0
+   },
+   {
+    "update": 1400,
+    "dream_reward": -110.02105712890625,
+    "dream_return": -111.30619812011719,
+    "dream_ended": 1.0,
+    "value_min": -147.6915283203125,
+    "entropy": 0.17871813011967785,
+    "grad_actor": 0.00012255994079168886,
+    "act_one_colour": 1.0
+   },
+   {
+    "update": 1600,
+    "dream_reward": -109.82056427001953,
+    "dream_return": -110.9959716796875,
+    "dream_ended": 1.0,
+    "value_min": -149.2906494140625,
+    "entropy": 0.17155255935636818,
+    "grad_actor": 6.646729889325798e-05,
+    "act_one_colour": 1.0
+   },
+   {
+    "update": 1800,
+    "dream_reward": -110.6806869506836,
+    "dream_return": -111.7581787109375,
+    "dream_ended": 1.0,
+    "value_min": -151.0306396484375,
+    "entropy": 0.16016894973213408,
+    "grad_actor": 0.0003241157392039895,
+    "act_one_colour": 1.0
+   }
+  ]
+ },
+ "diagnostic_after_results_endings": {
+  "chained": {
+   "solved": 0.0,
+   "one_colour": 1.0,
+   "mean_steps": 1.0,
+   "ended_at_step_1": 1.0,
+   "mean_return": -108.04158595969173
+  },
+  "chained_sup": {
+   "solved": 0.5509817430244575,
+   "one_colour": 0.0013778849466069584,
+   "mean_steps": 8.3861522562866,
+   "ended_at_step_1": 0.17878057182225285,
+   "mean_return": 55.955329071785556
+  },
+  "flat": {
+   "solved": 0.0,
+   "one_colour": 1.0,
+   "mean_steps": 1.0,
+   "ended_at_step_1": 1.0,
+   "mean_return": -108.04158595969173
+  }
+ },
+ "stop_rule": {
+  "chained": {
+   "depths": {
+    "1": {
+     "difference": -0.03820671378091873,
+     "interval": [
+      -0.04240282685512368,
+      -0.03433911219081274
+     ],
+     "passes": false
+    },
+    "2": {
+     "difference": -0.0031994704324801414,
+     "interval": [
+      -0.004523389232127096,
+      -0.0019831200353045164
+     ],
+     "passes": false
+    }
+   },
+   "passes": false,
+   "mean_success_1_to_4": 0.0
+  },
+  "chained_sup": {
+   "depths": {
+    "1": {
+     "difference": 0.8257508833922261,
+     "interval": [
+      0.806095406360424,
+      0.8452959363957597
+     ],
+     "passes": true
+    },
+    "2": {
+     "difference": 0.6552294792586054,
+     "interval": [
+      0.6278657325684025,
+      0.6832579435127978
+     ],
+     "passes": true
+    }
+   },
+   "passes": true,
+   "mean_success_1_to_4": 0.6365354923654037
+  }
+ },
+ "d3_goes_ahead": true,
+ "d3_actor": "chained_sup",
+ "value_max": {
+  "chained": 25.683456420898438,
+  "chained_sup": 88.72257232666016,
+  "flat": 0.0
+ },
+ "value_bound": 125.0,
+ "value_check_passes": {
+  "chained": true,
+  "chained_sup": true,
+  "flat": true
+ }
+}

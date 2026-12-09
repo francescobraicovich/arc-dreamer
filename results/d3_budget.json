@@ -1,0 +1,16 @@
+{
+ "runs": {
+  "chained_sup": {
+   "hours": 1.7297218661838107,
+   "seconds_per_update_10_to_20": 3.1899999999999977
+  }
+ },
+ "runs_hours_total": 1.7297218661838107,
+ "slurm_jobs": {
+  "813928": {
+   "hours": 1.7416666666666667,
+   "state": "COMPLETED"
+  }
+ },
+ "slurm_hours_total": 1.7416666666666667
+}

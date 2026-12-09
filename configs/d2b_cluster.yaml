@@ -1,0 +1,29 @@
+# D2b: D2 again with the agent aware of the 16-step limit (docs/project/plan.md, sections 2.9 and 3.2). The same
+# protocol, evaluation set, random baseline and number of updates as D2; the only change is `time_aware: true`.
+model_run: ../I-have-a-dreamer/runs/v2/supervised_compositional_seed0
+data: ../I-have-a-dreamer/data/v2_full.pt
+eval_set: results/d2_eval_set.pt
+world: interpreter
+device: cuda
+workers: 12
+act_workers: 2
+batch: 1024
+horizon: 15
+act_envs: 256
+loss_chunk: 128
+updates: 1800         # as D2 (plan.md 3.1); D2b took the same budget, see 3.2
+evaluations: 10
+warmup: 200
+supervised_updates: 2000
+supervised_batch: 1024
+actor_dim: 256
+actor_depth: 3
+critic_dim: 256
+critic_depth: 2
+heads: 8
+mlp_dim: 512
+embed: 32
+eval_batch: 1024
+eval_chunk: 16
+max_hours: 2.8
+time_aware: true

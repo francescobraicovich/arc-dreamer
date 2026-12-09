@@ -1,0 +1,32 @@
+{
+ "runs": {
+  "chained": {
+   "hours": 1.6469962303506003,
+   "seconds_per_update_10_to_20": 3.1599999999999993
+  },
+  "chained_sup": {
+   "hours": 1.7039416672123804,
+   "seconds_per_update_10_to_20": 3.1600000000000024
+  },
+  "flat": {
+   "hours": 1.293886169195175,
+   "seconds_per_update_10_to_20": 2.5799999999999996
+  }
+ },
+ "runs_hours_total": 4.644824066758156,
+ "slurm_jobs": {
+  "812832": {
+   "hours": 1.6522222222222223,
+   "state": "COMPLETED"
+  },
+  "812833": {
+   "hours": 1.71,
+   "state": "COMPLETED"
+  },
+  "812834": {
+   "hours": 1.2994444444444444,
+   "state": "COMPLETED"
+  }
+ },
+ "slurm_hours_total": 4.661666666666667
+}

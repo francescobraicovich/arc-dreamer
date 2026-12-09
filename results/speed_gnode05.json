@@ -1,0 +1,42 @@
+{
+ "host": "gnode05",
+ "platform": "Linux-5.14.0-687.5.3.el9_8.x86_64-x86_64-with-glibc2.34",
+ "cpu_count": 32,
+ "slurm_cpus": "16",
+ "slurm_job": "812513",
+ "device": "cuda",
+ "gpu": "NVIDIA H100 NVL",
+ "batch": 1024,
+ "run": "/mnt/beegfsnew/scratch/3157425/arc_study_v2/I-have-a-dreamer/runs/v2/supervised_compositional_seed0",
+ "data": "/mnt/beegfsnew/scratch/3157425/arc_study_v2/I-have-a-dreamer/data/v2_slice.pt",
+ "provenance": {
+  "arc3_dreamer": {
+   "path": "/mnt/beegfsnew/scratch/3157425/arc_study_v2/arc3-dreamer",
+   "commit": null,
+   "dirty": null,
+   "source_md5": "4472148704d1d01293511d1db0e338ec"
+  },
+  "dreamer": {
+   "path": "/mnt/beegfsnew/scratch/3157425/arc_study_v2/I-have-a-dreamer",
+   "commit": null,
+   "dirty": null,
+   "source_md5": "487b56475694c43aaaf55c8a602f6676"
+  },
+  "arc3": {
+   "path": "/mnt/beegfsnew/scratch/3157425/arc_study_v2/arc3",
+   "commit": "3c3bd18d43bc10c0c4ed7a2b93a25c032d4bf84d",
+   "dirty": true,
+   "source_md5": "109389ecd5af1e4b57fbf7d7dd45de12"
+  }
+ },
+ "interpreter_steps_per_second_one_core": 19307.337574819263,
+ "pool_workers": 14,
+ "pool_steps_per_second": 180951.96739572153,
+ "pool_enumerations_per_second": 8246.411013698573,
+ "encoder_grids_per_second_fp32": 7974.09592527915,
+ "model_steps_per_second_fp32": 2321.853369010642,
+ "model_enumerations_per_second_fp32": 170.5005545649833,
+ "encoder_grids_per_second_bf16": 24651.69454692419,
+ "model_steps_per_second_bf16": 7144.364680653813,
+ "model_enumerations_per_second_bf16": 511.3025383845515
+}

@@ -1,0 +1,46 @@
+{
+ "pilot": {
+  "seconds_per_update": 3.861111111111111,
+  "updates_timed": [
+   10,
+   100
+  ],
+  "full_eval_seconds": 73.0,
+  "greedy_mean_steps": 15.870823286255598,
+  "hours": 0.13688065952724882
+ },
+ "runs": {
+  "chained": {
+   "hours": 1.6195240400234858,
+   "seconds_per_update_10_to_20": 3.1499999999999995
+  },
+  "chained_sup": {
+   "hours": 1.6961347136894862,
+   "seconds_per_update_10_to_20": 3.1400000000000032
+  },
+  "flat": {
+   "hours": 1.2532990038394929,
+   "seconds_per_update_10_to_20": 2.47
+  }
+ },
+ "runs_hours_total": 4.5689577575524645,
+ "slurm_jobs": {
+  "812513": {
+   "hours": 0.1947222222222222,
+   "state": "COMPLETED"
+  },
+  "812560": {
+   "hours": 1.6233333333333333,
+   "state": "COMPLETED"
+  },
+  "812561": {
+   "hours": 1.7008333333333334,
+   "state": "COMPLETED"
+  },
+  "812562": {
+   "hours": 1.2605555555555557,
+   "state": "COMPLETED"
+  }
+ },
+ "slurm_hours_total": 4.779444444444445
+}

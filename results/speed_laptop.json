@@ -1,0 +1,39 @@
+{
+ "host": "Francescos-MacBook-Pro-3.local",
+ "platform": "macOS-27.2.1-arm64-arm-64bit",
+ "cpu_count": 10,
+ "slurm_cpus": null,
+ "slurm_job": null,
+ "device": "mps",
+ "gpu": null,
+ "batch": 1024,
+ "run": "../I-have-a-dreamer/runs/small/v2_supervised_compositional",
+ "data": "../I-have-a-dreamer/data/v2_slice.pt",
+ "provenance": {
+  "arc3_dreamer": {
+   "path": "/Users/francescobraicovich/Documents/Progetti/Personali/arc3-dreamer",
+   "commit": "e98c60051df20f62fd9719e6851c24416a16e0ff",
+   "dirty": true,
+   "source_md5": "b27d49576d077c8a76166b0b5a0829b3"
+  },
+  "dreamer": {
+   "path": "/Users/francescobraicovich/Documents/Progetti/Personali/I-have-a-dreamer",
+   "commit": "b8cd6fb2273c06583a85eef210196d562859c16a",
+   "dirty": true,
+   "source_md5": "89895ecdb6734915536d45d5b0125471"
+  },
+  "arc3": {
+   "path": "/Users/francescobraicovich/Documents/Progetti/Personali/arc3",
+   "commit": "3c3bd18d43bc10c0c4ed7a2b93a25c032d4bf84d",
+   "dirty": true,
+   "source_md5": "109389ecd5af1e4b57fbf7d7dd45de12"
+  }
+ },
+ "interpreter_steps_per_second_one_core": 16207.810210329544,
+ "pool_workers": 8,
+ "pool_steps_per_second": 117096.15264299401,
+ "pool_enumerations_per_second": 5746.524224996079,
+ "encoder_grids_per_second_fp32": 11651.773000213958,
+ "model_steps_per_second_fp32": 2676.284447508755,
+ "model_enumerations_per_second_fp32": 7.9160951219736475
+}

@@ -1,0 +1,95 @@
+{
+ "sources": [
+  "/mnt/beegfsnew/scratch/3157425/arc_study_v2/arc3/buffer/data/v2/full.pt",
+  "/mnt/beegfsnew/scratch/3157425/arc_study_v2/I-have-a-dreamer/data/v2_eval.pt"
+ ],
+ "per_cell": 500,
+ "quick_per_cell": 50,
+ "seed": 0,
+ "split": "validation (1)",
+ "pairs": 5806,
+ "quick_pairs": 750,
+ "md5": "011181ceb4bd166fa37583677cbeacdd",
+ "cells": {
+  "random/1": {
+   "available": 991,
+   "chosen": 500
+  },
+  "random/2": {
+   "available": 1000,
+   "chosen": 500
+  },
+  "random/3": {
+   "available": 1108,
+   "chosen": 500
+  },
+  "random/4": {
+   "available": 1028,
+   "chosen": 500
+  },
+  "random/5+": {
+   "available": 4196,
+   "chosen": 500
+  },
+  "rearc/1": {
+   "available": 1281,
+   "chosen": 500
+  },
+  "rearc/2": {
+   "available": 1238,
+   "chosen": 500
+  },
+  "rearc/3": {
+   "available": 1345,
+   "chosen": 500
+  },
+  "rearc/4": {
+   "available": 1039,
+   "chosen": 500
+  },
+  "rearc/5+": {
+   "available": 2888,
+   "chosen": 500
+  },
+  "arc_train/1": {
+   "available": 132,
+   "chosen": 132
+  },
+  "arc_train/2": {
+   "available": 133,
+   "chosen": 133
+  },
+  "arc_train/3": {
+   "available": 144,
+   "chosen": 144
+  },
+  "arc_train/4": {
+   "available": 101,
+   "chosen": 101
+  },
+  "arc_train/5+": {
+   "available": 296,
+   "chosen": 296
+  }
+ },
+ "provenance": {
+  "arc3_dreamer": {
+   "path": "/mnt/beegfsnew/scratch/3157425/arc_study_v2/arc3-dreamer",
+   "commit": null,
+   "dirty": null,
+   "source_md5": "4472148704d1d01293511d1db0e338ec"
+  },
+  "dreamer": {
+   "path": "/mnt/beegfsnew/scratch/3157425/arc_study_v2/I-have-a-dreamer",
+   "commit": null,
+   "dirty": null,
+   "source_md5": "487b56475694c43aaaf55c8a602f6676"
+  },
+  "arc3": {
+   "path": "/mnt/beegfsnew/scratch/3157425/arc_study_v2/arc3",
+   "commit": "3c3bd18d43bc10c0c4ed7a2b93a25c032d4bf84d",
+   "dirty": true,
+   "source_md5": "109389ecd5af1e4b57fbf7d7dd45de12"
+  }
+ }
+}
